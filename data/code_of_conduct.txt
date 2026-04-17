@@ -1,0 +1,224 @@
+EMPLOYEE CODE OF CONDUCT 2024
+
+============================
+1. ATTENDANCE & PUNCTUALITY
+============================
+- Standard working hours: 9:00 AM to 6:00 PM, Monday to Friday (total 45 hours per week including 1-hour lunch break; effective working hours: 40 per week)
+- Core hours: All employees must be available between 10:00 AM and 4:00 PM regardless of flexible schedule
+- Flexible working hours option: Employees may start between 8:00 AM and 10:00 AM with manager approval (end time adjusts accordingly)
+- Grace period: 15 minutes after scheduled start time
+- Late arrival beyond grace period on 3 or more occasions in a month counts as one half-day leave deduction
+- Attendance tracked through biometric fingerprint system at office entry points
+- Remote employees: Must log in to the attendance portal and be available on Teams/Slack during working hours
+- Overtime: Non-exempt employees receive 1.5x hourly rate for hours exceeding 45 per week; overtime must be pre-approved by manager
+- Compensatory off: Employees working on holidays or weekends are entitled to compensatory time off within 30 days
+- Half-day schedule: 9:00 AM to 1:00 PM or 2:00 PM to 6:00 PM
+- Lunch break: 1 hour between 12:00 PM and 2:00 PM (flexible within this window)
+- Short breaks: Two 15-minute breaks allowed — one in the morning and one in the afternoon
+
+============================
+2. DRESS CODE & APPEARANCE
+============================
+- Monday to Thursday: Business casual attire required
+  - Acceptable: Collared shirts, blouses, chinos, dress pants, knee-length skirts, closed-toe shoes, blazers
+  - Not acceptable: Ripped jeans, flip-flops, tank tops, shorts, graphic t-shirts with offensive content
+- Friday: Casual dress allowed (jeans, sneakers, t-shirts permitted)
+- Client-facing meetings: Formal business attire mandatory (suits, ties, formal dresses)
+- Virtual meetings with clients: Business casual from waist up minimum; professional background required
+- Identification badge must be worn visibly at all times within office premises
+- Religious and cultural attire is always welcome and respected
+- Specific departments (lab, warehouse, factory) must follow additional PPE and safety dress requirements
+- Tattoos and piercings: Acceptable unless they contain offensive imagery or language
+- Fragrance policy: Please be mindful of colleagues with sensitivities; avoid strong perfumes in open office areas
+
+============================
+3. WORKPLACE BEHAVIOR & CULTURE
+============================
+- Treat all colleagues, clients, vendors, and visitors with respect, dignity, and professionalism
+- Zero tolerance policy for:
+  - Sexual harassment (verbal, physical, visual, or online)
+  - Discrimination based on race, gender, age, religion, disability, sexual orientation, nationality, or any protected characteristic
+  - Bullying, intimidation, or threatening behavior
+  - Retaliation against anyone who reports a violation
+- Inclusive language must be used in all communications (written and verbal)
+- Diversity and inclusion training: Mandatory annual training for all employees (2 hours)
+- Anti-harassment training: Mandatory for all managers within 30 days of promotion; refresher every 2 years for all staff
+- Open door policy: Employees may approach any level of management with concerns without fear of reprisal
+- Company values: Integrity, Innovation, Collaboration, Customer Focus, Accountability
+- All employees are expected to embody these values in daily interactions
+- Team building: Each department has a quarterly team-building budget of $50 per person
+- Respectful workspace: Keep noise levels reasonable in open office areas; use meeting rooms or phone booths for calls
+
+============================
+4. USE OF COMPANY RESOURCES & TECHNOLOGY
+============================
+- Company equipment (laptops, monitors, phones, tablets) is provided for business use primarily
+- Reasonable personal use of company equipment is permitted during breaks and outside working hours
+- All company devices must have approved antivirus software, VPN, and disk encryption enabled
+- Personal devices connecting to company network must comply with BYOD (Bring Your Own Device) policy and have MDM software installed
+- Internet usage: Access to social media is permitted during breaks; streaming services (Netflix, YouTube for entertainment) should be limited to personal time
+- Company email: Must be used for professional communication only; auto-forwarding to personal email is prohibited
+- No downloading or installing unauthorized software, browser extensions, or applications on company devices
+- USB drives and external storage: Restricted on company devices; use approved cloud storage (OneDrive, Google Drive for Business) instead
+- Printing: Follow green printing policy — double-sided, black & white default; color printing requires justification
+- Social media guidelines: Employees may mention their employment but must not disclose confidential information, client names, financial data, or proprietary processes
+- Company social media accounts managed exclusively by the Marketing/Communications team
+- AI tools: Use of external AI tools (ChatGPT, etc.) for work requires manager approval; do not input confidential or client data into external AI platforms
+- Software licenses: All software must be properly licensed; using pirated software is grounds for termination
+- IT support: Available Monday-Friday 8:00 AM - 8:00 PM via helpdesk portal, email it-support@company.com, or Extension 5000; emergency support available 24/7 for critical issues
+
+============================
+5. CONFLICT OF INTEREST
+============================
+- Employees must disclose any outside employment, freelance work, consulting, or business interests that may conflict with company duties
+- Disclosure form must be submitted to HR annually during the ethics declaration period (January) and within 14 days of any new outside engagement
+- No acceptance of gifts, hospitality, or entertainment exceeding $50 in value from clients, vendors, suppliers, or partners
+- Gifts exceeding $50 must be declared to HR and may need to be returned or donated to the company charity fund
+- Cash gifts of any amount are never acceptable
+- Family members (spouse, parent, child, sibling) cannot be in a direct reporting relationship
+- If a reporting relationship develops due to reorganization, HR must be notified within 7 days and an alternative reporting structure will be arranged
+- Employees must declare any personal, romantic, or familial relationships with colleagues, clients, or vendors
+- Board memberships or advisory roles with external organizations require written approval from department VP
+- No competing with the company's business interests during or for 12 months after employment (as per non-compete clause in employment contract)
+
+============================
+6. CONFIDENTIALITY & DATA PROTECTION
+============================
+- All company data, trade secrets, business strategies, financial information, and client information are strictly confidential
+- Non-disclosure agreement (NDA) is in effect during employment and for 24 months after separation
+- Data classification levels: Public, Internal, Confidential, Highly Confidential
+  - Public: Press releases, published marketing materials
+  - Internal: Company policies, org charts, internal announcements
+  - Confidential: Client data, financial reports, employee records, contracts
+  - Highly Confidential: M&A information, executive compensation, security credentials, source code
+- No sharing of Confidential or Highly Confidential information via personal email, messaging apps, or unauthorized cloud storage
+- Clean desk policy: Lock away sensitive documents when leaving desk; shred confidential papers using designated shredders
+- Screen lock: Computers must auto-lock after 5 minutes of inactivity; manually lock (Win+L / Cmd+Ctrl+Q) when leaving desk
+- Data breach reporting: Report any suspected data breach to security@company.com and IT within 1 hour of discovery
+- GDPR / data privacy: Customer and employee personal data must be handled per the company's Data Privacy Policy and applicable laws
+- Return all confidential materials, documents, and data upon resignation, termination, or transfer
+- Violations of confidentiality may result in termination and legal action
+
+============================
+7. HEALTH, SAFETY & ENVIRONMENT
+============================
+- All employees must follow workplace safety protocols and complete annual safety training
+- Report any accidents, injuries, near-misses, or hazards immediately to your manager and the Safety Officer (safety@company.com, Extension 5500)
+- Incident report form must be filed within 24 hours of any workplace incident
+- First aid kits located on every floor near reception and break rooms; AED (defibrillator) units on floors 1, 3, and 5
+- Trained first aiders identified with green badges — minimum 2 per floor
+- No alcohol, illegal drugs, or controlled substances on company premises
+- Prescription medications that may impair judgment must be disclosed to HR confidentially
+- Smoking: Only in designated outdoor smoking areas; minimum 25 feet from building entrances
+- Ergonomics: Request an ergonomic assessment from HR if experiencing discomfort; adjustable desks and ergonomic accessories available upon request
+- Emergency procedures:
+  - Fire alarms: Evacuate immediately via nearest staircase (do not use elevators); proceed to designated assembly point in parking lot
+  - Earthquake: Drop, cover, and hold; evacuate after shaking stops
+  - Medical emergency: Call Extension 9999 or local emergency services; administer first aid if trained
+  - Active threat: Run, Hide, or Fight; follow security team instructions
+- Fire drills conducted quarterly; participation is mandatory
+- Floor wardens assigned on each floor; responsible for headcount during evacuation
+- Building access: ID card required for entry 24/7; visitors must sign in at reception and be escorted at all times
+- CCTV surveillance in common areas for security purposes
+- Environmental commitment: Reduce, reuse, recycle; e-waste collection drives quarterly; paperless initiatives encouraged
+
+============================
+8. COMMUNICATION GUIDELINES
+============================
+- Email response time: Internal emails within 24 hours; client emails within 4 business hours
+- Meeting etiquette: Start and end on time; have a clear agenda; take and distribute minutes within 24 hours
+- No-meeting blocks: Wednesday afternoons (1:00 PM - 5:00 PM) reserved as focus time — no meetings unless urgent
+- Instant messaging (Teams/Slack): For quick questions and informal collaboration; not a substitute for formal communication
+- Video calls: Camera on recommended for team meetings; mandatory for client meetings
+- After-hours communication: Avoid sending non-urgent messages outside working hours; use scheduled send if drafting after hours
+- Company-wide announcements: Distributed through official email and intranet only
+- Feedback culture: Regular 1-on-1 meetings between managers and reports (recommended bi-weekly minimum)
+- Anonymous feedback: Available through quarterly engagement surveys and the "Speak Up" portal
+
+============================
+9. GRIEVANCE & COMPLAINT PROCEDURE
+============================
+Step 1: Discuss the concern with your immediate supervisor/manager informally
+Step 2: If unresolved or if the complaint involves the supervisor, submit a formal written complaint to HR via the Grievance Portal or email hr-grievance@company.com
+Step 3: HR acknowledges receipt within 2 business days
+Step 4: HR conducts a thorough investigation within 7 working days (may extend to 14 days for complex cases); all parties interviewed confidentially
+Step 5: Resolution meeting with all relevant parties within 14 working days of complaint submission
+Step 6: Written outcome provided to the complainant within 3 business days of resolution meeting
+Step 7: If dissatisfied, appeal to the Ethics Committee or Senior Management within 7 days of receiving the outcome
+Step 8: Ethics Committee reviews and provides final decision within 14 days
+
+- Whistleblower protection: Employees reporting violations in good faith are protected from any retaliation
+- Anonymous reporting: Available via ethics hotline 1-800-555-ETHICS or online at ethics.company.com
+- All complaints are treated as confidential; information shared only on a need-to-know basis
+- External mediation may be arranged for complex disputes at company expense
+- HR maintains records of all grievances for compliance and trend analysis; data anonymized in reports
+
+============================
+10. DISCIPLINARY ACTIONS & PROCESS
+============================
+Minor violations (examples: occasional tardiness, dress code violation, minor policy non-compliance):
+- First offense: Verbal warning (documented in employee file)
+- Second offense: Written warning with corrective action plan
+- Third offense: Final written warning; may include loss of privileges (WFH, flexible hours)
+
+Moderate violations (examples: repeated minor violations, insubordination, negligence):
+- Written warning + Performance Improvement Plan (PIP) of 30-60 days
+- If no improvement: Suspension without pay (1-5 days) or demotion
+- Further violations: Termination with notice
+
+Serious violations (examples: data breach, theft, fraud, violence, severe harassment):
+- Immediate suspension pending investigation
+- If substantiated: Termination with immediate effect
+- Legal action may be pursued
+
+Gross misconduct (examples: embezzlement, criminal activity, endangering others):
+- Immediate termination without notice
+- Forfeiture of severance and bonus eligibility
+- Reported to relevant authorities as required by law
+
+- All disciplinary actions can be appealed within 7 days through the Grievance Portal
+- Employee may have a witness or representative present during disciplinary meetings
+- HR maintains disciplinary records for 5 years; verbal warnings removed after 12 months of clean record
+
+============================
+11. RESIGNATION, TERMINATION & EXIT PROCESS
+============================
+Resignation:
+- Notice period: 30 days for individual contributors; 60 days for managers and above; 90 days for directors and above
+- Notice period may be waived partially or fully at company's discretion (garden leave or immediate release)
+- Resignation submitted in writing (email to manager + HR) or via HR portal
+- Employees may be asked to assist with knowledge transfer and handover documentation during notice period
+- Counter-offer discussions, if any, must conclude within 5 business days of resignation submission
+
+Termination by Company:
+- Involuntary termination requires HR and Legal review
+- Severance: 2 weeks of salary per completed year of service (minimum 4 weeks, maximum 26 weeks)
+- Severance not applicable in cases of termination for cause (misconduct, fraud, etc.)
+- Outplacement support: 3 months of career counseling and resume assistance for laid-off employees
+
+Exit Process:
+- Exit interview with HR: Mandatory (scheduled during last week of employment)
+- Return company property: Laptop, charger, mouse, ID card, access cards, parking pass, company credit card, any files or documents
+- Access revocation: Email, VPN, building access, and all system accounts disabled on last working day by 6:00 PM
+- Final settlement: Last salary + leave encashment + pro-rated bonus (if applicable) + reimbursements — processed within 45 working days of last working day
+- Experience letter and relieving letter: Issued within 7 working days of final settlement
+- References: Company provides factual reference (dates of employment, designation) upon request; performance-based references at discretion of former manager
+- Post-employment obligations: NDA (24 months), non-compete (12 months), non-solicitation of clients and employees (12 months)
+- Alumni network: Former employees invited to join company alumni group for networking and rehire opportunities
+
+============================
+12. WORKPLACE FLEXIBILITY & ACCOMMODATIONS
+============================
+- Flexible start times: 8:00 AM - 10:00 AM with corresponding end times (requires manager approval)
+- Compressed work week: Work 4 x 10-hour days with Friday off (available for select roles with VP approval)
+- Part-time arrangements: Available for employees transitioning back from extended leave (minimum 20 hours/week)
+- Job sharing: Two employees may share one full-time role with HR and manager approval
+- Lactation rooms: Private rooms available on floors 2 and 4 for nursing mothers
+- Prayer/meditation room: Available on floor 3, open to all employees
+- Disability accommodations: Reasonable accommodations provided per applicable law; contact HR to initiate interactive process
+- Neurodiversity support: Quiet workspaces, noise-canceling headphones, and flexible sensory environments available upon request
+- Temporary modified duties: Available for employees returning from injury or illness with medical documentation
+
+Contact HR for clarifications: hr@company.com | Phone: +1-555-0123
+Anonymous reporting: ethics.company.com | Ethics Hotline: 1-800-555-ETHICS
+Version 2024.2 | Effective January 1, 2024
